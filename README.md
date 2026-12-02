@@ -11,6 +11,8 @@ Links:
 - GitHub: https://github.com/Bhavneeth-Games
 - Discord: https://discord.gg/ERAJg22Bdq
 
+![Wonderbrushed downloads](Wonderbrushed%20Downloads.svg)
+
 Installation instructions:
 
 Download the latest release to you computer and extract the .zip file. Select the resulting folder and hit ctrl + X to cut it. Then go to your home folder and show hidden folders using the option or by hitting ctrl + H. Then go to ~/.local/share/icons/ and paste the folder in. Now go to System Settings>Icons, Select Wonderbrushed and apply.
