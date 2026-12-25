@@ -11,7 +11,7 @@ Links:
 - GitHub: https://github.com/Bhavneeth-Games
 - Discord: https://discord.gg/ERAJg22Bdq
 
-![Wonderbrushed downloads](Wonderbrushed%20Downloads.svg)
+<img width="1760" height="1320" alt="image" src="https://github.com/user-attachments/assets/79039f64-c817-4dd2-8ce8-47126edb720c" />
 
 Installation instructions:
 
